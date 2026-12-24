@@ -1,0 +1,2177 @@
+{
+ "updated": "2026-12-24",
+ "programs": {
+  "chase": {
+   "name": "Chase points",
+   "pointValue": 2.0,
+   "source": "https://upgradedpoints.com/travel/points-and-miles-valuations/",
+   "checked": "2026-12-23",
+   "rule": "Points move in blocks of 1,000.",
+   "partners": [
+    { "name": "United", "kind": "airline", "ratio": 1 },
+    { "name": "Southwest", "kind": "airline", "ratio": 1 },
+    { "name": "Hyatt", "kind": "hotel", "ratio": 0.75, "cards": { "sapphire-reserve": 1 } },
+    { "name": "Air Canada", "kind": "airline", "ratio": 1 },
+    { "name": "Air France and KLM", "kind": "airline", "ratio": 1 },
+    { "name": "British Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Virgin Atlantic", "kind": "airline", "ratio": 1 },
+    { "name": "JetBlue", "kind": "airline", "ratio": 1 },
+    { "name": "Singapore Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "Iberia", "kind": "airline", "ratio": 1 },
+    { "name": "Aer Lingus", "kind": "airline", "ratio": 1 },
+    { "name": "Cathay Pacific", "kind": "airline", "ratio": 1 },
+    { "name": "Qantas", "kind": "airline", "ratio": 1 },
+    { "name": "Marriott", "kind": "hotel", "ratio": 1 },
+    { "name": "IHG", "kind": "hotel", "ratio": 1 },
+    { "name": "Wyndham", "kind": "hotel", "ratio": 1 }
+   ],
+   "partnersSource": "https://www.nerdwallet.com/travel/learn/heres-how-you-can-transfer-your-points-from-any-major-credit-card-issuer",
+   "partnersChecked": "2026-12-23",
+   "guide": {
+    "title": "How to transfer Chase points",
+    "by": "Going.com",
+    "minutes": 5,
+    "url": "https://www.going.com/guides/chase-points-transfer-guide"
+   }
+  },
+  "amex": {
+   "name": "Amex points",
+   "pointValue": 2.0,
+   "source": "https://thepointsguy.com/loyalty-programs/monthly-valuations/",
+   "checked": "2026-12-23",
+   "rule": "Points mostly move in blocks of 1,000.",
+   "partners": [
+    { "name": "Delta", "kind": "airline", "ratio": 1 },
+    { "name": "Hilton", "kind": "hotel", "ratio": 2 },
+    { "name": "British Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Air France and KLM", "kind": "airline", "ratio": 1 },
+    { "name": "Air Canada", "kind": "airline", "ratio": 1 },
+    { "name": "Virgin Atlantic", "kind": "airline", "ratio": 1 },
+    { "name": "JetBlue", "kind": "airline", "ratio": 0.8 },
+    { "name": "Singapore Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "ANA", "kind": "airline", "ratio": 1 },
+    { "name": "Avianca", "kind": "airline", "ratio": 1 },
+    { "name": "Emirates", "kind": "airline", "ratio": 0.8 },
+    { "name": "Cathay Pacific", "kind": "airline", "ratio": 0.8 },
+    { "name": "Qatar Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Qantas", "kind": "airline", "ratio": 1 },
+    { "name": "Iberia", "kind": "airline", "ratio": 1 },
+    { "name": "Aer Lingus", "kind": "airline", "ratio": 1 },
+    { "name": "Aeromexico", "kind": "airline", "ratio": 1.6 },
+    { "name": "Marriott", "kind": "hotel", "ratio": 1 },
+    { "name": "Choice", "kind": "hotel", "ratio": 1 },
+    { "name": "Leading Hotels of the World", "kind": "hotel", "ratio": 0.25 },
+    { "name": "Fanatics", "kind": "shop", "ratio": 0.01 }
+   ],
+   "partnersSource": "https://global.americanexpress.com/rewards/transfer",
+   "partnersChecked": "2026-12-23",
+   "guide": {
+    "title": "How to transfer Amex points",
+    "by": "Going.com",
+    "minutes": 5,
+    "url": "https://www.going.com/guides/amex-points-transfer-guide"
+   }
+  },
+  "citi": {
+   "name": "Citi points",
+   "pointValue": 1.6,
+   "source": "https://upgradedpoints.com/travel/points-and-miles-valuations/",
+   "checked": "2026-12-23",
+   "rule": "You need at least 1,000 points to move any.",
+   "partners": [
+    { "name": "American Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "JetBlue", "kind": "airline", "ratio": 1 },
+    { "name": "Virgin Atlantic", "kind": "airline", "ratio": 1 },
+    { "name": "Air France and KLM", "kind": "airline", "ratio": 1 },
+    { "name": "Singapore Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "Turkish Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "Qatar Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Cathay Pacific", "kind": "airline", "ratio": 1 },
+    { "name": "Avianca", "kind": "airline", "ratio": 1 },
+    { "name": "Emirates", "kind": "airline", "ratio": 0.8 },
+    { "name": "Etihad", "kind": "airline", "ratio": 1 },
+    { "name": "EVA Air", "kind": "airline", "ratio": 1 },
+    { "name": "Japan Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "Copa", "kind": "airline", "ratio": 1 },
+    { "name": "Qantas", "kind": "airline", "ratio": 1 },
+    { "name": "Thai Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Choice", "kind": "hotel", "ratio": 1.5 },
+    { "name": "Wyndham", "kind": "hotel", "ratio": 1 },
+    { "name": "Preferred Hotels", "kind": "hotel", "ratio": 2 },
+    { "name": "Accor", "kind": "hotel", "ratio": 0.5 },
+    { "name": "Leading Hotels of the World", "kind": "hotel", "ratio": 0.2 }
+   ],
+   "partnersSource": "https://www.nerdwallet.com/travel/learn/heres-how-you-can-transfer-your-points-from-any-major-credit-card-issuer",
+   "partnersChecked": "2026-12-23"
+  },
+  "capitalone": {
+   "name": "Capital One miles",
+   "pointValue": 1.8,
+   "source": "https://upgradedpoints.com/travel/points-and-miles-valuations/",
+   "checked": "2026-12-23",
+   "rule": "You need at least 1,000 miles to move any.",
+   "partners": [
+    { "name": "Air Canada", "kind": "airline", "ratio": 1 },
+    { "name": "Turkish Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "British Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Air France and KLM", "kind": "airline", "ratio": 1 },
+    { "name": "Virgin Atlantic", "kind": "airline", "ratio": 1 },
+    { "name": "Singapore Airlines", "kind": "airline", "ratio": 1 },
+    { "name": "JetBlue", "kind": "airline", "ratio": 0.6 },
+    { "name": "Avianca", "kind": "airline", "ratio": 1 },
+    { "name": "Cathay Pacific", "kind": "airline", "ratio": 1 },
+    { "name": "Qatar Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Qantas", "kind": "airline", "ratio": 1 },
+    { "name": "Etihad", "kind": "airline", "ratio": 1 },
+    { "name": "Finnair", "kind": "airline", "ratio": 1 },
+    { "name": "TAP Portugal", "kind": "airline", "ratio": 1 },
+    { "name": "Aeromexico", "kind": "airline", "ratio": 1 },
+    { "name": "Emirates", "kind": "airline", "ratio": 0.75 },
+    { "name": "Copa", "kind": "airline", "ratio": 0.75 },
+    { "name": "EVA Air", "kind": "airline", "ratio": 0.75 },
+    { "name": "Japan Airlines", "kind": "airline", "ratio": 0.75 },
+    { "name": "Wyndham", "kind": "hotel", "ratio": 1 },
+    { "name": "Choice", "kind": "hotel", "ratio": 1 },
+    { "name": "Preferred Hotels", "kind": "hotel", "ratio": 2 },
+    { "name": "Accor", "kind": "hotel", "ratio": 0.5 }
+   ],
+   "partnersSource": "https://www.capitalone.com/learn-grow/money-management/venture-miles-transfer-partnerships/",
+   "partnersChecked": "2026-12-23",
+   "guide": {
+    "title": "How to transfer Capital One miles",
+    "by": "Going.com",
+    "minutes": 9,
+    "url": "https://www.going.com/guides/capital-one-points-transfer-guide"
+   }
+  },
+  "wellsfargo": {
+   "name": "Wells Fargo points",
+   "pointValue": 1.5,
+   "source": "https://upgradedpoints.com/travel/points-and-miles-valuations/",
+   "checked": "2026-12-23",
+   "rule": "You can move any amount.",
+   "partners": [
+    { "name": "British Airways", "kind": "airline", "ratio": 1 },
+    { "name": "Iberia", "kind": "airline", "ratio": 1 },
+    { "name": "JetBlue", "kind": "airline", "ratio": 1 },
+    { "name": "Air France and KLM", "kind": "airline", "ratio": 1 },
+    { "name": "Virgin Atlantic", "kind": "airline", "ratio": 1 },
+    { "name": "Avianca", "kind": "airline", "ratio": 1 },
+    { "name": "Aer Lingus", "kind": "airline", "ratio": 1 },
+    { "name": "Cathay Pacific", "kind": "airline", "ratio": 1 },
+    { "name": "Choice", "kind": "hotel", "ratio": 2 },
+    { "name": "Wyndham", "kind": "hotel", "ratio": 2 }
+   ],
+   "partnersSource": "https://www.nerdwallet.com/travel/learn/heres-how-you-can-transfer-your-points-from-any-major-credit-card-issuer",
+   "partnersChecked": "2026-12-23"
+  }
+ },
+ "transferBonuses": [
+  {
+   "id": "chase-virgin-2026-12",
+   "program": "chase",
+   "partner": "Virgin Atlantic",
+   "currency": "Virgin points",
+   "percent": 40,
+   "end": "2026-12-30",
+   "verdict": "good",
+   "headline": "Good if you have a trip in mind",
+   "say": "New York to London starts at 6,000 Virgin points plus about $93 in taxes and fees, one way in economy. With this bonus that takes 5,000 Chase points. As cash, those points are worth $50.",
+   "steps": [
+    "Find the flight on virginatlantic.com first",
+    "Move the points in the Chase app",
+    "Book it with your Virgin points"
+   ],
+   "source": "https://upgradedpoints.com/news/chase-virgin-atlantic-transfer-bonus/",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "amex-hilton-2026-12",
+   "program": "amex",
+   "partner": "Hilton",
+   "currency": "Hilton points",
+   "percent": 30,
+   "end": "2026-12-31",
+   "verdict": "bad",
+   "headline": "Usually a bad trade",
+   "say": "Even with the bonus, 1,000 Amex points turn into Hilton points worth about $11. Moved to an airline, they’re often worth about $20. Only do this to top up for a stay you’ve already found.",
+   "steps": [
+    "Find the stay on hilton.com first",
+    "Check that the bonus shows in your Amex account, because not everyone gets it",
+    "Move only what you need, then book with your Hilton points"
+   ],
+   "source": "https://upgradedpoints.com/news/amex-hilton-transfer-bonus/",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "capitalone-copa-2026-12",
+   "program": "capitalone",
+   "partner": "Copa",
+   "currency": "Copa miles",
+   "percent": 30,
+   "end": "2026-12-31",
+   "verdict": "depends",
+   "headline": "Only if you’re flying Copa",
+   "say": "Even with the bonus, 1,000 Capital One miles become 975 Copa miles. Most other airlines give you 1,000 without any bonus. It’s only worth it for a Copa flight you’ve already found.",
+   "steps": [
+    "Find the flight on copaair.com first",
+    "Move the miles in the Capital One app",
+    "Book it with your Copa miles"
+   ],
+   "source": "https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/",
+   "checked": "2026-12-23"
+  }
+ ],
+ "articles": {
+  "credit": {
+   "title": "What is a statement credit?",
+   "by": "Chase",
+   "minutes": 3,
+   "url": "https://www.chase.com/personal/credit-cards/education/rewards-benefits/what-is-a-statement-credit"
+  },
+  "points": {
+   "title": "What points and miles are worth",
+   "by": "The Points Guy",
+   "minutes": 2,
+   "url": "https://thepointsguy.com/new-to-rewards/what-rewards-are-worth"
+  },
+  "partner": {
+   "title": "How to transfer points, step by step",
+   "by": "Going.com",
+   "minutes": 8,
+   "url": "https://www.going.com/guides/how-to-transfer-credit-card-points"
+  },
+  "partners": {
+   "title": "Transfer partners, bank by bank",
+   "by": "NerdWallet",
+   "minutes": 4,
+   "url": "https://www.nerdwallet.com/travel/learn/heres-how-you-can-transfer-your-points-from-any-major-credit-card-issuer"
+  },
+  "bigFee": {
+   "title": "Is a premium card worth the fee?",
+   "by": "The Points Guy",
+   "minutes": 8,
+   "url": "https://thepointsguy.com/credit-cards/premium-credit-cards-worth-it"
+  },
+  "fee": {
+   "title": "Is an annual fee worth paying?",
+   "by": "NerdWallet",
+   "minutes": 7,
+   "url": "https://www.nerdwallet.com/credit-cards/learn/credit-card-annual-fee-free"
+  }
+ },
+ "cards": [
+  {
+   "id": "freedom-flex",
+   "name": "Chase Freedom Flex",
+   "shortName": "Freedom Flex",
+   "issuer": "Chase",
+   "networks": [
+    "mastercard"
+   ],
+   "color": "#0F2B4C",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "dining",
+     "name": "Dining",
+     "extra": 2,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "drugstores",
+     "name": "Drugstores",
+     "extra": 2,
+     "categories": [
+      "drugstore"
+     ]
+    },
+    {
+     "id": "2026q4",
+     "name": "Groceries and dining this quarter",
+     "extra": 4,
+     "categories": [
+      "groceries",
+      "dining"
+     ],
+     "start": "2026-10-01",
+     "end": "2026-12-31",
+     "activation": true,
+     "activateBy": "2026-12-14",
+     "cap": {
+      "id": "rotating",
+      "amount": 1500,
+      "period": "quarter"
+     },
+     "source": "https://media.chase.com/news/chase-freedom-2026-q4-categories"
+    },
+    {
+     "id": "2027q1",
+     "name": "Groceries and streaming this quarter",
+     "extra": 4,
+     "categories": [
+      "groceries",
+      "streaming"
+     ],
+     "start": "2027-01-01",
+     "end": "2027-03-31",
+     "activation": true,
+     "cap": {
+      "id": "rotating",
+      "amount": 1500,
+      "period": "quarter"
+     },
+     "source": "https://cardstack.money/articles/news/chase-freedom-flex-q1-2027-categories"
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+   "checked": "2026-12-06",
+   "program": "chase",
+   "rotating": true,
+   "activateURL": "https://www.chase.com/freedomflex",
+   "fee": 0,
+   "bestFor": "its 5% categories",
+   "about": "No yearly fee. Every three months it pays 5% on new types of shopping, once you turn them on.",
+   "credits": [
+    {
+     "id": "doordash",
+     "name": "DoorDash groceries",
+     "amount": 10,
+     "period": "quarter",
+     "say": "Get $10 off one DoorDash grocery or shop order every three months with your Freedom Flex.",
+     "steps": [
+      "Turn on DashPass with your card",
+      "Order groceries or from a shop on DoorDash",
+      "Pick the $10 promo when you check out"
+     ],
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Restaurant orders"
+      },
+      {
+       "label": "Good to know",
+       "text": "DashPass is free for the first 6 months, then you pay for it"
+      }
+     ],
+     "end": "2027-12-31",
+     "stores": [
+      "doordash"
+     ],
+     "source": "https://help.doordash.com/en-us/consumers/article/chase-partnership",
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "freedom-unlimited",
+   "name": "Chase Freedom Unlimited",
+   "shortName": "Freedom Unlimited",
+   "issuer": "Chase",
+   "networks": [
+    "visa"
+   ],
+   "color": "#1B4F8F",
+   "base": 1.5,
+   "bonuses": [
+    {
+     "id": "dining",
+     "name": "Dining",
+     "extra": 1.5,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "drugstores",
+     "name": "Drugstores",
+     "extra": 1.5,
+     "categories": [
+      "drugstore"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+   "checked": "2026-12-06",
+   "program": "chase",
+   "fee": 0,
+   "bestFor": "everything else",
+   "about": "No yearly fee and at least 1.5% back on everything. Restaurants and drugstores get more.",
+   "credits": [
+    {
+     "id": "doordash",
+     "name": "DoorDash groceries",
+     "amount": 10,
+     "period": "quarter",
+     "say": "Get $10 off one DoorDash grocery or shop order every three months with your Freedom Unlimited.",
+     "steps": [
+      "Turn on DashPass with your card",
+      "Order groceries or from a shop on DoorDash",
+      "Pick the $10 promo when you check out"
+     ],
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Restaurant orders"
+      },
+      {
+       "label": "Good to know",
+       "text": "DashPass is free for the first 6 months, then you pay for it"
+      }
+     ],
+     "end": "2027-12-31",
+     "stores": [
+      "doordash"
+     ],
+     "source": "https://help.doordash.com/en-us/consumers/article/chase-partnership",
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "sapphire-preferred",
+   "name": "Chase Sapphire Preferred",
+   "shortName": "Sapphire Preferred",
+   "issuer": "Chase",
+   "networks": [
+    "visa"
+   ],
+   "color": "#173F73",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "threes",
+     "name": "Dining, gas, EV charging and streaming",
+     "extra": 2,
+     "categories": [
+      "dining",
+      "gas",
+      "ev",
+      "streaming"
+     ]
+    },
+    {
+     "id": "travel",
+     "name": "Travel",
+     "extra": 1,
+     "categories": [
+      "travel",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+   "checked": "2026-12-06",
+   "program": "chase",
+   "transfers": true,
+   "fee": 95,
+   "bestFor": "gas and streaming",
+   "about": "A low fee travel card that’s easy to keep. Its points can move to airlines and hotels.",
+   "credits": [
+    {
+     "id": "doordash",
+     "name": "DoorDash groceries",
+     "amount": 10,
+     "period": "month",
+     "say": "Get $10 off a DoorDash grocery or shop order each month with your Sapphire Preferred.",
+     "steps": [
+      "Turn on the free DashPass membership",
+      "Order groceries or from a shop on DoorDash",
+      "Pick the $10 promo when you check out"
+     ],
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Restaurant orders"
+      }
+     ],
+     "end": "2029-12-31",
+     "stores": [
+      "doordash"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "hotel",
+     "name": "Hotels booked with Chase",
+     "amount": 100,
+     "period": "anniversary",
+     "say": "Book a hotel through Chase Travel with your Sapphire Preferred and get up to $100 back.",
+     "steps": [
+      "Find a hotel on Chase Travel",
+      "Pay with your Sapphire Preferred"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Rooms you book on the hotel’s own site"
+      }
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "globalentry",
+     "name": "Airport security signup",
+     "amount": 120,
+     "period": "fourYears",
+     "say": "Apply for Global Entry or TSA PreCheck with your Sapphire Preferred and Chase pays the fee.",
+     "steps": [
+      "Apply on the government’s Global Entry or TSA PreCheck site",
+      "Pay the fee with your Sapphire Preferred"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "Pick Global Entry if you travel abroad. It includes TSA PreCheck."
+      }
+     ],
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "sapphire-reserve",
+   "name": "Chase Sapphire Reserve",
+   "shortName": "Sapphire Reserve",
+   "issuer": "Chase",
+   "networks": [
+    "visa"
+   ],
+   "color": "#141E2B",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "dining",
+     "name": "Dining",
+     "extra": 2,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "travel",
+     "name": "Flights and hotels booked direct",
+     "extra": 3,
+     "categories": [
+      "airline",
+      "hotel"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+   "checked": "2026-12-06",
+   "program": "chase",
+   "transfers": true,
+   "fee": 795,
+   "bestFor": "trips",
+   "about": "A travel card with a big fee that pays you back in credits. It only makes sense if you use them.",
+   "credits": [
+    {
+     "id": "doordash-any",
+     "name": "DoorDash order",
+     "amount": 15,
+     "period": "month",
+     "say": "Get $15 off one DoorDash order each month, restaurants included.",
+     "steps": [
+      "Turn on the free DashPass membership",
+      "Order on DoorDash",
+      "Pick the $15 promo when you check out"
+     ],
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "What you don’t use on that one order is gone"
+      }
+     ],
+     "end": "2029-12-31",
+     "stores": [
+      "doordash"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "doordash-shop",
+     "name": "DoorDash groceries",
+     "amount": 20,
+     "period": "month",
+     "say": "Get $10 off two DoorDash grocery or shop orders each month.",
+     "steps": [
+      "Turn on the free DashPass membership",
+      "Order groceries or from a shop on DoorDash",
+      "Pick a $10 promo when you check out",
+      "Do it once more for the other $10"
+     ],
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Restaurant orders"
+      }
+     ],
+     "end": "2029-12-31",
+     "stores": [
+      "doordash"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "lyft",
+     "name": "Lyft rides",
+     "amount": 10,
+     "period": "month",
+     "say": "Get up to $10 off Lyft rides each month with your Sapphire Reserve.",
+     "steps": [
+      "Add your Sapphire Reserve to the Lyft app",
+      "Take a ride",
+      "Lyft takes the money off"
+     ],
+     "end": "2027-09-30",
+     "stores": [
+      "lyft"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "peloton",
+     "name": "Peloton membership",
+     "amount": 10,
+     "period": "month",
+     "say": "Pay for a Peloton membership with your Sapphire Reserve and get $10 back each month.",
+     "steps": [
+      "Turn it on once in the Chase app",
+      "Pay for the membership with your Sapphire Reserve"
+     ],
+     "billCredit": true,
+     "end": "2027-12-31",
+     "stores": [
+      "peloton"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "dining",
+     "name": "Exclusive Tables",
+     "amount": 150,
+     "period": "half",
+     "say": "Eat at a restaurant on Chase’s Exclusive Tables list and get up to $150 back.",
+     "steps": [
+      "Find a restaurant on the list in OpenTable",
+      "Pay with your Sapphire Reserve"
+     ],
+     "billCredit": true,
+     "stores": [
+      "opentable"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "stubhub",
+     "name": "StubHub tickets",
+     "amount": 150,
+     "period": "half",
+     "say": "Buy tickets on StubHub or viagogo with your Sapphire Reserve and get up to $150 back.",
+     "steps": [
+      "Turn it on once in the Chase app",
+      "Buy tickets with your Sapphire Reserve"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Gift cards"
+      }
+     ],
+     "end": "2027-12-31",
+     "stores": [
+      "stubhub",
+      "viagogo"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "travel",
+     "name": "Any travel",
+     "amount": 300,
+     "period": "anniversary",
+     "say": "Buy anything travel related with your Sapphire Reserve and Chase pays back the first $300 each year.",
+     "steps": [
+      "Pay for travel with your Sapphire Reserve"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Works for",
+       "text": "Flights, hotels, trains, taxis, parking, tolls and more"
+      }
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "edit",
+     "name": "Hotels in The Edit",
+     "amount": 500,
+     "period": "year",
+     "say": "Book a hotel from The Edit, Chase’s list of high-end hotels, and get up to $250 back. You can do it twice a year.",
+     "steps": [
+      "Find a hotel in The Edit on Chase Travel",
+      "Choose Pay Now and stay at least two nights",
+      "Pay with your Sapphire Reserve"
+     ],
+     "billCredit": true,
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "globalentry",
+     "name": "Airport security signup",
+     "amount": 120,
+     "period": "fourYears",
+     "say": "Apply for Global Entry or TSA PreCheck with your Sapphire Reserve and Chase pays the fee.",
+     "steps": [
+      "Apply on the government’s Global Entry or TSA PreCheck site",
+      "Pay the fee with your Sapphire Reserve"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "Pick Global Entry if you travel abroad. It includes TSA PreCheck."
+      }
+     ],
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "prime-visa",
+   "name": "Prime Visa",
+   "shortName": "Prime Visa",
+   "issuer": "Chase",
+   "networks": [
+    "visa"
+   ],
+   "color": "#23424F",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "amazon",
+     "name": "Whole Foods and Amazon stores",
+     "extra": 4,
+     "stores": [
+      "wholefoods",
+      "amazonfresh",
+      "amazongo"
+     ]
+    },
+    {
+     "id": "twos",
+     "name": "Gas, dining and transit",
+     "extra": 1,
+     "categories": [
+      "gas",
+      "dining",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+   "checked": "2026-12-06",
+   "note": "5% rates need a Prime membership. Without one they are 3%.",
+   "fee": 0,
+   "bestFor": "Amazon and Whole Foods",
+   "about": "Your Amazon card. It pays 5% back at Amazon and Whole Foods for as long as you have Prime.",
+   "credits": []
+  },
+  {
+   "id": "amex-gold",
+   "name": "American Express Gold",
+   "shortName": "Amex Gold",
+   "issuer": "Amex",
+   "networks": [
+    "amex"
+   ],
+   "color": "#B8975A",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "dining",
+     "name": "Restaurants",
+     "extra": 3,
+     "categories": [
+      "dining"
+     ],
+     "cap": {
+      "id": "dining",
+      "amount": 50000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "groceries",
+     "name": "U.S. supermarkets",
+     "extra": 3,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "id": "groceries",
+      "amount": 25000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "flights",
+     "name": "Flights",
+     "extra": 2,
+     "categories": [
+      "airline"
+     ]
+    }
+   ],
+   "source": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+   "checked": "2026-12-06",
+   "program": "amex",
+   "transfers": true,
+   "cashValue": 0.6,
+   "fee": 325,
+   "bestFor": "food",
+   "about": "Your food card. Use it at restaurants and US supermarkets, and use its monthly credits to cover the fee.",
+   "credits": [
+    {
+     "id": "dining",
+     "name": "Grubhub and more",
+     "amount": 10,
+     "period": "month",
+     "say": "Order from Grubhub or eat at one of four restaurant chains with your Gold, and Amex gives you up to $10 back each month.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Gold at one of the places below"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Works at",
+       "text": "Grubhub, Seamless, Five Guys, Buffalo Wild Wings, The Cheesecake Factory and Wonder"
+      }
+     ],
+     "stores": [
+      "fiveguys",
+      "buffalowildwings",
+      "cheesecakefactory",
+      "grubhub",
+      "seamless"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "uber",
+     "name": "Uber and Uber Eats",
+     "amount": 10,
+     "period": "month",
+     "say": "Your Gold puts $10 in your Uber account each month.",
+     "steps": [
+      "Add your Gold to the Uber app once",
+      "Pick an Amex card when you pay",
+      "Uber takes the money off your ride or order"
+     ],
+     "facts": [
+      {
+       "label": "Works for",
+       "text": "Rides and orders in the US"
+      }
+     ],
+     "stores": [
+      "uber",
+      "ubereats"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "dunkin",
+     "name": "Dunkin’",
+     "amount": 7,
+     "period": "month",
+     "say": "Buy coffee at Dunkin’ with your Gold and Amex gives you up to $7 back each month.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Gold at a US Dunkin’"
+     ],
+     "billCredit": true,
+     "stores": [
+      "dunkin"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "resy",
+     "name": "Resy restaurants",
+     "amount": 50,
+     "period": "half",
+     "say": "Eat at a US restaurant that’s on Resy, pay with your Gold, and Amex gives you up to $50 back.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Gold at a US restaurant that’s on Resy"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Works at",
+       "text": "More than 10,000 US restaurants"
+      }
+     ],
+     "stores": [
+      "resy"
+     ],
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "amex-platinum",
+   "name": "American Express Platinum",
+   "shortName": "Amex Platinum",
+   "issuer": "Amex",
+   "networks": [
+    "amex"
+   ],
+   "color": "#A3A8AE",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "flights",
+     "name": "Flights",
+     "extra": 4,
+     "categories": [
+      "airline"
+     ],
+     "cap": {
+      "id": "flights",
+      "amount": 500000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+   "checked": "2026-12-06",
+   "program": "amex",
+   "transfers": true,
+   "cashValue": 0.6,
+   "fee": 895,
+   "bestFor": "flights",
+   "about": "A travel card with a big fee that pays you back in credits. It only makes sense if you use them.",
+   "credits": [
+    {
+     "id": "uber",
+     "name": "Uber and Uber Eats",
+     "amount": 15,
+     "period": "month",
+     "say": "Your Platinum puts $15 in your Uber account each month, plus an extra $20 every December.",
+     "steps": [
+      "Add your Platinum to the Uber app once",
+      "Pick an Amex card when you pay",
+      "Uber takes the money off your ride or order"
+     ],
+     "facts": [
+      {
+       "label": "Works for",
+       "text": "Rides and orders in the US"
+      }
+     ],
+     "stores": [
+      "uber",
+      "ubereats"
+     ],
+     "extra": {
+      "12": 20
+     },
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "streaming",
+     "name": "Streaming and news",
+     "amount": 25,
+     "period": "month",
+     "say": "Pay for a streaming or news service on Amex’s list with your Platinum and get up to $25 back each month.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay for a service on the list with your Platinum"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Works for",
+       "text": "Disney+, Hulu, ESPN, Peacock, Paramount+, YouTube Premium, YouTube TV, The New York Times and The Wall Street Journal"
+      },
+      {
+       "label": "Doesn’t count",
+       "text": "Plans you pay for through an app store or another company"
+      }
+     ],
+     "source": "https://www.americanexpress.com/en-us/credit-cards/credit-intel/how-does-the-amex-platinum-digital-entertainment-credit-work/",
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "walmart",
+     "name": "Walmart+ membership",
+     "amount": 12.95,
+     "period": "month",
+     "say": "Pay for a monthly Walmart+ membership with your Platinum and Amex pays you back for it.",
+     "steps": [
+      "Sign up for the monthly Walmart+ plan",
+      "Pay for it with your Platinum"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "The yearly plan"
+      }
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "resy",
+     "name": "Resy restaurants",
+     "amount": 100,
+     "period": "quarter",
+     "say": "Eat at a US restaurant that’s on Resy, pay with your Platinum, and Amex gives you up to $100 back.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Platinum at a US restaurant that’s on Resy"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Works at",
+       "text": "More than 10,000 US restaurants"
+      }
+     ],
+     "stores": [
+      "resy"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "lululemon",
+     "name": "lululemon",
+     "amount": 75,
+     "period": "quarter",
+     "say": "Spend $75 at lululemon with your Platinum and Amex gives you the $75 back.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Platinum in a US store or on lululemon.com"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Outlet stores"
+      }
+     ],
+     "stores": [
+      "lululemon"
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "hotel",
+     "name": "Hotels booked with Amex",
+     "amount": 300,
+     "period": "half",
+     "say": "Book certain hotels through Amex Travel with your Platinum and get up to $300 back.",
+     "steps": [
+      "Find a hotel in Fine Hotels + Resorts or The Hotel Collection",
+      "Prepay with your Platinum"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "From Jan 1, 2027 you need to stay at least two nights"
+      }
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "airline",
+     "name": "Airline fees",
+     "amount": 200,
+     "period": "year",
+     "say": "Pick one airline each year and get up to $200 back on its extra charges, like checked bags.",
+     "steps": [
+      "Choose your airline in the Amex app",
+      "Pay that airline’s fees with your Platinum"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "The plane ticket itself"
+      }
+     ],
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "uberone",
+     "name": "Uber One membership",
+     "amount": 120,
+     "period": "year",
+     "say": "Pay for an Uber One membership with your Platinum and get up to $120 back each year.",
+     "steps": [
+      "Sign up for Uber One in the Uber app",
+      "Pay for it with your Platinum"
+     ],
+     "billCredit": true,
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "clear",
+     "name": "CLEAR+ airport lines",
+     "amount": 219,
+     "period": "year",
+     "say": "Join CLEAR+ to skip ahead in airport security lines, and Amex pays you back up to $219 each year.",
+     "steps": [
+      "Sign up for CLEAR+",
+      "Pay for it with your Platinum"
+     ],
+     "billCredit": true,
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "oura",
+     "name": "Oura Ring",
+     "amount": 200,
+     "period": "year",
+     "say": "Buy an Oura Ring with your Platinum and get up to $200 back.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Buy the ring on ouraring.com with your Platinum"
+     ],
+     "billCredit": true,
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "equinox",
+     "name": "Equinox gym or app",
+     "amount": 300,
+     "period": "year",
+     "say": "Pay for an Equinox gym or Equinox+ app membership with your Platinum and get up to $300 back each year.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay for the membership with your Platinum"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Day passes, personal training, the spa and anything bought through an app store"
+      }
+     ],
+     "stores": [
+      "equinox"
+     ],
+     "source": "https://global.americanexpress.com/card-benefits/detail/credit-equinox/platinum",
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "globalentry",
+     "name": "Airport security signup",
+     "amount": 120,
+     "period": "fourYears",
+     "say": "Apply for Global Entry or TSA PreCheck with your Platinum and Amex pays the fee.",
+     "steps": [
+      "Apply on the government’s Global Entry or TSA PreCheck site",
+      "Pay the fee with your Platinum"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "Pick Global Entry if you travel abroad. It includes TSA PreCheck. On its own, TSA PreCheck pays up to $85."
+      }
+     ],
+     "source": "https://global.americanexpress.com/card-benefits/detail/global-entry/platinum",
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "amex-bcp",
+   "name": "Amex Blue Cash Preferred",
+   "shortName": "Blue Cash Preferred",
+   "issuer": "Amex",
+   "networks": [
+    "amex"
+   ],
+   "color": "#24548C",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "groceries",
+     "name": "U.S. supermarkets",
+     "extra": 5,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "id": "groceries",
+      "amount": 6000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "streaming",
+     "name": "Streaming",
+     "extra": 5,
+     "categories": [
+      "streaming"
+     ]
+    },
+    {
+     "id": "threes",
+     "name": "Gas and transit",
+     "extra": 2,
+     "categories": [
+      "gas",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+   "checked": "2026-12-06",
+   "fee": 95,
+   "bestFor": "groceries and streaming",
+   "about": "Your grocery card. It pays 6% back at US supermarkets and on streaming.",
+   "credits": [
+    {
+     "id": "disney",
+     "name": "Disney+, Hulu and ESPN",
+     "amount": 10,
+     "period": "month",
+     "say": "Pay for Disney+, Hulu or ESPN with your Blue Cash Preferred and get up to $10 back each month.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Blue Cash Preferred on the service’s own website"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Plans you pay for through an app store or another company"
+      },
+      {
+       "label": "Good to know",
+       "text": "A yearly plan only gets $10 back once, so pay monthly"
+      }
+     ],
+     "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+     "checked": "2026-12-23"
+    }
+   ],
+   "note": "The yearly fee is $0 for the first year."
+  },
+  {
+   "id": "amex-bce",
+   "name": "Amex Blue Cash Everyday",
+   "shortName": "Blue Cash Everyday",
+   "issuer": "Amex",
+   "networks": [
+    "amex"
+   ],
+   "color": "#2F6CA3",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "groceries",
+     "name": "U.S. supermarkets",
+     "extra": 2,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "id": "groceries",
+      "amount": 6000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "gas",
+     "name": "U.S. gas stations",
+     "extra": 2,
+     "categories": [
+      "gas"
+     ],
+     "cap": {
+      "id": "gas",
+      "amount": 6000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+   "checked": "2026-12-06",
+   "fee": 0,
+   "bestFor": "groceries and gas",
+   "about": "No yearly fee and 3% back at US supermarkets and gas stations.",
+   "credits": [
+    {
+     "id": "disney",
+     "name": "Disney+, Hulu and ESPN",
+     "amount": 7,
+     "period": "month",
+     "say": "Pay for Disney+, Hulu or ESPN with your Blue Cash Everyday and get up to $7 back each month.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Pay with your Blue Cash Everyday on the service’s own website"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Plans you pay for through an app store or another company"
+      },
+      {
+       "label": "Good to know",
+       "text": "A yearly plan only gets $7 back once, so pay monthly"
+      }
+     ],
+     "source": "https://global.americanexpress.com/card-benefits/detail/disney-streaming-credit/blue-cash-everyday",
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "homechef",
+     "name": "Home Chef meal kits",
+     "amount": 15,
+     "period": "month",
+     "say": "Pay for a Home Chef plan with your Blue Cash Everyday and get up to $15 back each month.",
+     "steps": [
+      "Turn it on once in the Amex app",
+      "Order through the Home Chef link Amex gives you",
+      "Pay with your Blue Cash Everyday"
+     ],
+     "billCredit": true,
+     "source": "https://global.americanexpress.com/card-benefits/detail/home-chef-credit/blue-cash-everyday",
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "citi-double-cash",
+   "name": "Citi Double Cash",
+   "shortName": "Double Cash",
+   "issuer": "Citi",
+   "networks": [
+    "mastercard"
+   ],
+   "color": "#6B7280",
+   "base": 2,
+   "bonuses": [],
+   "source": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+   "checked": "2026-12-06",
+   "program": "citi",
+   "note": "1% when you buy and 1% when you pay.",
+   "fee": 0,
+   "bestFor": "everything else",
+   "about": "The simple one. 2% back on everything and no yearly fee.",
+   "credits": []
+  },
+  {
+   "id": "citi-custom-cash",
+   "name": "Citi Custom Cash",
+   "shortName": "Custom Cash",
+   "issuer": "Citi",
+   "networks": [
+    "mastercard"
+   ],
+   "color": "#3B5B7A",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "top",
+     "name": "Your top category",
+     "extra": 4,
+     "pick": 1,
+     "cap": {
+      "id": "top",
+      "amount": 500,
+      "period": "month"
+     },
+     "choices": [
+      {
+       "name": "Restaurants",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Groceries",
+       "categories": [
+        "groceries"
+       ]
+      },
+      {
+       "name": "Gas",
+       "categories": [
+        "gas"
+       ]
+      },
+      {
+       "name": "Drugstores",
+       "categories": [
+        "drugstore"
+       ]
+      },
+      {
+       "name": "Home improvement",
+       "categories": [
+        "homeImprovement"
+       ]
+      },
+      {
+       "name": "Travel",
+       "categories": [
+        "travel"
+       ]
+      },
+      {
+       "name": "Transit",
+       "categories": [
+        "transit"
+       ]
+      },
+      {
+       "name": "Streaming",
+       "categories": [
+        "streaming"
+       ]
+      },
+      {
+       "name": "Gyms",
+       "categories": [
+        "gym"
+       ]
+      },
+      {
+       "name": "Live entertainment",
+       "categories": [
+        "liveEvents"
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/usc/Multi/Featured/default.htm",
+   "checked": "2026-12-06",
+   "program": "citi",
+   "note": "The 5% goes to whichever category you spend most on each billing cycle, so pick the one you use this card for.",
+   "fee": 0,
+   "bestFor": "your top category",
+   "about": "No yearly fee and 5% back on whatever you spend most on each month, up to $500 of spending.",
+   "credits": []
+  },
+  {
+   "id": "citi-strata-premier",
+   "name": "Citi Strata Premier",
+   "shortName": "Strata Premier",
+   "issuer": "Citi",
+   "networks": [
+    "mastercard"
+   ],
+   "color": "#1E2A44",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "threes",
+     "name": "Dining, groceries, gas, EV charging, flights and hotels",
+     "extra": 2,
+     "categories": [
+      "dining",
+      "groceries",
+      "gas",
+      "ev",
+      "airline",
+      "hotel"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+   "checked": "2026-12-06",
+   "program": "citi",
+   "transfers": true,
+   "fee": 95,
+   "bestFor": "food, gas and trips",
+   "about": "One card for most of your spending. Restaurants, groceries, gas, flights and hotels all earn 3 points per $1.",
+   "credits": [
+    {
+     "id": "hotel",
+     "name": "Hotels booked with Citi",
+     "amount": 100,
+     "period": "year",
+     "say": "Book one hotel stay of $500 or more through Citi Travel and get $100 off.",
+     "steps": [
+      "Find a stay of $500 or more on cititravel.com",
+      "Prepay with your Strata Premier",
+      "The $100 comes off when you book"
+     ],
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "citi-costco",
+   "name": "Costco Anywhere Visa",
+   "shortName": "Costco Anywhere",
+   "issuer": "Citi",
+   "networks": [
+    "visa"
+   ],
+   "color": "#7A2430",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "gas",
+     "name": "Gas and EV charging",
+     "extra": 3,
+     "categories": [
+      "gas",
+      "ev"
+     ],
+     "cap": {
+      "id": "gas",
+      "amount": 7000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "costco-gas",
+     "name": "Costco gas",
+     "extra": 1,
+     "categories": [
+      "gas"
+     ],
+     "stores": [
+      "costco"
+     ],
+     "cap": {
+      "id": "gas",
+      "amount": 7000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "threes",
+     "name": "Restaurants and travel",
+     "extra": 2,
+     "categories": [
+      "dining",
+      "travel"
+     ]
+    },
+    {
+     "id": "costco",
+     "name": "Costco",
+     "extra": 1,
+     "categories": [
+      "wholesale"
+     ],
+     "stores": [
+      "costco"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+   "checked": "2026-12-06",
+   "fee": 0,
+   "bestFor": "gas and Costco",
+   "about": "Your gas card. It pays 4% back on gas, 5% at Costco’s own pumps and 3% at restaurants.",
+   "credits": []
+  },
+  {
+   "id": "c1-venture-x",
+   "name": "Capital One Venture X",
+   "shortName": "Venture X",
+   "issuer": "Capital One",
+   "networks": [
+    "visa"
+   ],
+   "color": "#1C2733",
+   "base": 2,
+   "bonuses": [],
+   "source": "https://www.capitalone.com/credit-cards/venture-x/",
+   "checked": "2026-12-06",
+   "program": "capitalone",
+   "transfers": true,
+   "cashValue": 0.5,
+   "fee": 395,
+   "bestFor": "everything else",
+   "about": "Your everything card. Use it whenever no other card earns more.",
+   "credits": [
+    {
+     "id": "travel",
+     "name": "Trips booked with Capital One",
+     "amount": 300,
+     "period": "anniversary",
+     "say": "Book flights, hotels or a rental car through Capital One Travel and take $300 off each year.",
+     "steps": [
+      "Book on Capital One Travel",
+      "Check that the credit is applied before you pay"
+     ],
+     "facts": [
+      {
+       "label": "Doesn’t count",
+       "text": "Trips you book anywhere else"
+      }
+     ],
+     "source": "https://www.nerdwallet.com/travel/learn/venture-x-travel-credit",
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "miles",
+     "name": "10,000 bonus miles",
+     "amount": 100,
+     "period": "anniversary",
+     "say": "Every year you keep the card, Capital One gives you 10,000 miles. They’re worth $100 when you book travel with them.",
+     "steps": [
+      "Nothing to do. They show up after your card’s yearly date"
+     ],
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "The first ones come after you’ve had the card for a year"
+      }
+     ],
+     "automatic": true,
+     "checked": "2026-12-23"
+    },
+    {
+     "id": "globalentry",
+     "name": "Airport security signup",
+     "amount": 120,
+     "period": "fourYears",
+     "say": "Apply for Global Entry or TSA PreCheck with your Venture X and Capital One pays the fee.",
+     "steps": [
+      "Apply on the government’s Global Entry or TSA PreCheck site",
+      "Pay the fee with your Venture X"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "Pick Global Entry if you travel abroad. It includes TSA PreCheck."
+      }
+     ],
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "c1-venture",
+   "name": "Capital One Venture",
+   "shortName": "Venture",
+   "issuer": "Capital One",
+   "networks": [
+    "visa",
+    "mastercard",
+    "discover"
+   ],
+   "color": "#23466B",
+   "base": 2,
+   "bonuses": [],
+   "source": "https://www.capitalone.com/credit-cards/venture/",
+   "checked": "2026-12-06",
+   "program": "capitalone",
+   "transfers": true,
+   "cashValue": 0.5,
+   "fee": 95,
+   "bestFor": "everything else",
+   "about": "2 miles per $1 on everything, so there’s nothing to remember.",
+   "credits": [
+    {
+     "id": "globalentry",
+     "name": "Airport security signup",
+     "amount": 120,
+     "period": "fourYears",
+     "say": "Apply for Global Entry or TSA PreCheck with your Venture and Capital One pays the fee.",
+     "steps": [
+      "Apply on the government’s Global Entry or TSA PreCheck site",
+      "Pay the fee with your Venture"
+     ],
+     "billCredit": true,
+     "facts": [
+      {
+       "label": "Good to know",
+       "text": "Pick Global Entry if you travel abroad. It includes TSA PreCheck."
+      }
+     ],
+     "checked": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "c1-savor",
+   "name": "Capital One Savor",
+   "shortName": "Savor",
+   "issuer": "Capital One",
+   "networks": [
+    "visa",
+    "mastercard",
+    "discover"
+   ],
+   "color": "#B5322E",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "threes",
+     "name": "Dining, groceries, entertainment and streaming",
+     "extra": 2,
+     "categories": [
+      "dining",
+      "groceries",
+      "entertainment",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/savor/",
+   "checked": "2026-12-06",
+   "program": "capitalone",
+   "fee": 0,
+   "bestFor": "food and fun",
+   "about": "No yearly fee and 3% back on restaurants, groceries, streaming and nights out.",
+   "credits": []
+  },
+  {
+   "id": "c1-quicksilver",
+   "name": "Capital One Quicksilver",
+   "shortName": "Quicksilver",
+   "issuer": "Capital One",
+   "networks": [
+    "visa",
+    "mastercard",
+    "discover"
+   ],
+   "color": "#5B6673",
+   "base": 1.5,
+   "bonuses": [],
+   "source": "https://www.capitalone.com/credit-cards/quicksilver/",
+   "checked": "2026-12-06",
+   "program": "capitalone",
+   "fee": 0,
+   "bestFor": "everything else",
+   "about": "The simple one. 1.5% back on everything and no yearly fee.",
+   "credits": []
+  },
+  {
+   "id": "discover-it",
+   "name": "Discover it Cash Back",
+   "shortName": "Discover it",
+   "issuer": "Discover",
+   "networks": [
+    "discover"
+   ],
+   "color": "#E07A1F",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "2026q4",
+     "name": "Restaurants, entertainment and utilities this quarter",
+     "extra": 4,
+     "categories": [
+      "dining",
+      "entertainment",
+      "utilities"
+     ],
+     "start": "2026-10-01",
+     "end": "2026-12-31",
+     "activation": true,
+     "cap": {
+      "id": "rotating",
+      "amount": 1500,
+      "period": "quarter"
+     },
+     "source": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
+    },
+    {
+     "id": "2027q1",
+     "name": "Grocery, home improvement and department stores this quarter",
+     "extra": 4,
+     "categories": [
+      "groceries",
+      "homeImprovement",
+      "departmentStore"
+     ],
+     "start": "2027-01-01",
+     "end": "2027-03-31",
+     "activation": true,
+     "cap": {
+      "id": "rotating",
+      "amount": 1500,
+      "period": "quarter"
+     },
+     "source": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+   "checked": "2026-12-06",
+   "rotating": true,
+   "activateURL": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
+   "note": "Discover's first-year cashback match isn't counted.",
+   "fee": 0,
+   "bestFor": "its 5% categories",
+   "about": "No yearly fee. Every three months it pays 5% on new types of shopping, once you turn them on.",
+   "credits": []
+  },
+  {
+   "id": "wf-active-cash",
+   "name": "Wells Fargo Active Cash",
+   "shortName": "Active Cash",
+   "issuer": "Wells Fargo",
+   "networks": [
+    "visa"
+   ],
+   "color": "#1F4FD8",
+   "base": 2,
+   "bonuses": [],
+   "source": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+   "checked": "2026-12-06",
+   "fee": 0,
+   "bestFor": "everything else",
+   "about": "The simple one. 2% back on everything and no yearly fee.",
+   "credits": []
+  },
+  {
+   "id": "wf-autograph",
+   "name": "Wells Fargo Autograph",
+   "shortName": "Autograph",
+   "issuer": "Wells Fargo",
+   "networks": [
+    "visa"
+   ],
+   "color": "#5A2E6E",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "threes",
+     "name": "Dining, travel, gas, transit, phone and streaming",
+     "extra": 2,
+     "categories": [
+      "dining",
+      "travel",
+      "transit",
+      "gas",
+      "ev",
+      "phone",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+   "checked": "2026-12-06",
+   "program": "wellsfargo",
+   "transfers": true,
+   "fee": 0,
+   "bestFor": "phone bills and transit",
+   "about": "No yearly fee and nothing to keep track of. Good for your phone bill, transit and hotels.",
+   "credits": []
+  },
+  {
+   "id": "usb-cash-plus",
+   "name": "U.S. Bank Cash+",
+   "shortName": "Cash+",
+   "issuer": "US Bank",
+   "networks": [
+    "visa"
+   ],
+   "color": "#1D3F8A",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "five",
+     "name": "5% categories",
+     "extra": 4,
+     "pick": 2,
+     "choices": [
+      {
+       "name": "Fast food",
+       "categories": [
+        "fastFood"
+       ]
+      },
+      {
+       "name": "Home utilities",
+       "categories": [
+        "utilities"
+       ]
+      },
+      {
+       "name": "TV, internet and streaming",
+       "categories": [
+        "streaming"
+       ]
+      },
+      {
+       "name": "Department stores",
+       "categories": [
+        "departmentStore"
+       ]
+      },
+      {
+       "name": "Cell phone",
+       "categories": [
+        "phone"
+       ]
+      },
+      {
+       "name": "Electronics stores",
+       "categories": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Sporting goods",
+       "categories": [
+        "sportingGoods"
+       ]
+      },
+      {
+       "name": "Movie theaters",
+       "categories": [
+        "movies"
+       ]
+      },
+      {
+       "name": "Furniture stores",
+       "categories": [
+        "furniture"
+       ]
+      },
+      {
+       "name": "Ground transportation",
+       "categories": [
+        "transit"
+       ]
+      },
+      {
+       "name": "Gyms",
+       "categories": [
+        "gym"
+       ]
+      },
+      {
+       "name": "Select clothing stores",
+       "categories": [
+        "clothing"
+       ]
+      }
+     ],
+     "cap": {
+      "id": "five",
+      "amount": 2000,
+      "period": "quarter"
+     }
+    },
+    {
+     "id": "two",
+     "name": "2% category",
+     "extra": 1,
+     "pick": 1,
+     "choices": [
+      {
+       "name": "Groceries",
+       "categories": [
+        "groceries"
+       ]
+      },
+      {
+       "name": "Restaurants",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Gas and EV charging",
+       "categories": [
+        "gas",
+        "ev"
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+   "checked": "2026-12-06",
+   "note": "U.S. Bank asks you to choose categories each quarter.",
+   "fee": 0,
+   "bestFor": "the categories you pick",
+   "about": "No yearly fee and 5% back on two types of shopping you choose. You choose again every three months.",
+   "credits": []
+  },
+  {
+   "id": "boa-customized",
+   "name": "Bank of America Customized Cash",
+   "shortName": "Customized Cash",
+   "issuer": "BoA",
+   "networks": [
+    "visa",
+    "mastercard"
+   ],
+   "color": "#A3212E",
+   "base": 1,
+   "bonuses": [
+    {
+     "id": "choice",
+     "name": "3% category",
+     "extra": 2,
+     "pick": 1,
+     "cap": {
+      "id": "combined",
+      "amount": 2500,
+      "period": "quarter"
+     },
+     "choices": [
+      {
+       "name": "Gas and EV charging",
+       "categories": [
+        "gas",
+        "ev"
+       ]
+      },
+      {
+       "name": "Dining",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Drugstores",
+       "categories": [
+        "drugstore"
+       ]
+      },
+      {
+       "name": "Travel",
+       "categories": [
+        "travel",
+        "transit"
+       ]
+      },
+      {
+       "name": "Home improvement and furnishings",
+       "categories": [
+        "homeImprovement",
+        "furniture"
+       ]
+      },
+      {
+       "name": "Online shopping",
+       "categories": [
+        "streaming",
+        "phone"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "groceries",
+     "name": "Grocery stores and wholesale clubs",
+     "extra": 1,
+     "categories": [
+      "groceries",
+      "wholesale"
+     ],
+     "cap": {
+      "id": "combined",
+      "amount": 2500,
+      "period": "quarter"
+     }
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/cash-back-category-choices/",
+   "checked": "2026-12-06",
+   "note": "The first-year 6% offer and Preferred Rewards boosts aren't counted.",
+   "fee": 0,
+   "bestFor": "the category you pick",
+   "about": "No yearly fee and 3% back on one type of shopping you choose, plus 2% on groceries.",
+   "credits": []
+  },
+  {
+   "id": "boa-unlimited",
+   "name": "Bank of America Unlimited Cash",
+   "shortName": "Unlimited Cash",
+   "issuer": "BoA",
+   "networks": [
+    "visa",
+    "mastercard"
+   ],
+   "color": "#7D1B2B",
+   "base": 1.5,
+   "bonuses": [],
+   "source": "https://www.bankofamerica.com/credit-cards/cash-back-credit-cards/",
+   "checked": "2026-12-06",
+   "note": "The first-year 2% offer and Preferred Rewards boosts aren't counted.",
+   "fee": 0,
+   "bestFor": "everything else",
+   "about": "The simple one. 1.5% back on everything and no yearly fee.",
+   "credits": []
+  },
+  {
+   "id": "target-circle",
+   "name": "Target Circle Card",
+   "shortName": "Target Circle Card",
+   "issuer": "Target",
+   "networks": [],
+   "color": "#B00020",
+   "base": 5,
+   "bonuses": [],
+   "source": "https://www.target.com/circlecard",
+   "checked": "2026-12-06",
+   "onlyAt": [
+    "target"
+   ],
+   "note": "5% off at checkout, at Target only.",
+   "fee": 0,
+   "bestFor": "Target",
+   "about": "5% off everything at Target, taken off when you pay. It doesn’t work anywhere else.",
+   "credits": []
+  },
+  {
+   "id": "apple-card",
+   "name": "Apple Card",
+   "shortName": "Apple Card",
+   "issuer": "Apple",
+   "networks": [
+    "mastercard"
+   ],
+   "color": "#D9D9DE",
+   "base": 2,
+   "bonuses": [
+    {
+     "id": "threes",
+     "name": "3% partner stores",
+     "extra": 1,
+     "stores": [
+      "apple",
+      "acehardware",
+      "nike",
+      "walgreens",
+      "duanereade",
+      "exxon",
+      "mobil",
+      "exxonmobil",
+      "hertz",
+      "chargepoint"
+     ]
+    }
+   ],
+   "source": "https://www.apple.com/apple-card/",
+   "checked": "2026-12-06",
+   "note": "These rates need Apple Pay. The physical card earns 1%.",
+   "fee": 0,
+   "bestFor": "paying with your phone",
+   "about": "2% back when you pay with Apple Pay, and 3% at Apple and a few other stores. No yearly fee.",
+   "credits": []
+  }
+ ]
+}
